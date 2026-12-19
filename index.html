@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Каталог оборудования</title>
+    <title>Каталог курятины</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
     <div class="card">
-        <h1>Каталог оборудования</h1>
+        <h1>Каталог курятины</h1>
 
         <div class="filters">
             <label>
@@ -24,6 +24,13 @@
                 <input type="checkbox" id="availableOnly">
                 Только в наличии
             </label>
+        </div>
+
+        <div class="catalog" id="catalog"></div>
+
+        <div class="nameses">
+            <button id="showNames">Показать названия</button>
+            <div class="namesOutput" id="namesOutput"></div>
         </div>
     </div>
 </body>
