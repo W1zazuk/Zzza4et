@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 16px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #ffd0ae;
+    color: #1f2937;
+}
+
+.nameses {
+    margin-top: 16px;
+}
+
+.card {
+    max-width: 760px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 12px;
+    padding: 28px 32px 36px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+    margin: 0 0 24px;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+h2 {
+    margin: 28px 0 14px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.filters {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.filters label {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+select,
+input[type="text"] {
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    background: #fff;
+    outline: none;
+}
+
+select:focus,
+input[type="text"]:focus {
+    border-color: #711e05;
+}
+
+.catalog {
+    border-top: 1px solid #e5e7eb;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1.4fr 0.7fr 0.8fr 0.9fr;
+    gap: 12px;
+    padding: 12px 4px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+    align-items: center;
+}
+
+.row .name {
+    font-weight: 600;
+}
+
+.status-in {
+    color: #0c9a53;
+    font-weight: 600;
+}
+
+.status-out {
+    color: #b50909;
+    font-weight: 600;
+}
+
+.empty {
+    padding: 16px 4px;
+    color: #3f537b;
+    font-size: 14px;
+}
+
+button {
+    padding: 9px 16px;
+    border-radius: 6px;
+    background: #d9760d;
+    font-size: 14px;
+    color: #fff;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ba4807;
+}
+
+.buttPrimary {
+    background: #d9760d;
+    color: #fff;
+    font-weight: 600;
+}
+
+.buttPrimary:hover {
+    background: #ba4807;
+}
+
+.namesOutput {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #374151;
+}
+
+.searchRow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.searchRow label {
+    font-size: 14px;
+}
+
+.searchResult {
+    margin-top: 16px;
+    background: #faa188;
+    border-radius: 8px;
+    padding: 16px 18px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.searchResult .resultName {
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.searchResult.emptyResult {
+    color: #6e0505;
+}

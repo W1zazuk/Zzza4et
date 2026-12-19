@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
     <div class="card">
         <h1>Каталог курятины</h1>
@@ -16,7 +18,6 @@
                 Категория
                 <select id="categoryFilter">
                     <option value="all">Все категории</option>
-                    <option value=""></option>
                 </select>
             </label>
 
@@ -32,6 +33,15 @@
             <button id="showNames">Показать названия</button>
             <div class="namesOutput" id="namesOutput"></div>
         </div>
+
+        <h2>Поиск по инвентарному коду</h2>
+        <div class="searchRow">
+            <label for="codeInput">Код</label>
+            <input type="text" id="codeInput" placeholder="Например, A-57">
+            <button class="buttPrimary" id="searchButt">Найти</button>
+        </div>
+        <div class="searchResult" id="searchResult" style="display: none;"></div>
     </div>
 </body>
+
 </html>
